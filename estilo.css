@@ -1,0 +1,32 @@
+#menu{
+    font-size: 60px;
+    background-color: rgb(235, 22, 122);
+    height: 100px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    text-align: center;
+    color: aliceblue;
+}
+#div1{
+    background-color: rgb(252, 61, 163);
+    font-size: 60px;
+    width: 50px;
+    height: 45px;
+    float: left;
+}
+#div2{
+background-color: palevioletred;
+height: 1100px;
+width: 50%;
+float: right;
+font-family: 'Times New Roman', Times, serif;
+text-align: center;
+font-style: initial;
+font-size: 35px;
+color: aliceblue;
+}
+div3{
+    background-color: aliceblue;
+height: 500px; ;
+width: 30%;
+float: left;
+}
